@@ -1,0 +1,24 @@
+# Individual Experience and Collective Cultural Identity in Eighteenth-Century Irish Poetry
+
+## Project Overview
+
+This digital humanities project investigates how eighteenth-century Irish poets represent individual experience through recurring expressions of emotion, morality, and social relationships, and how these representations might illuminate broader questions of collective cultural identity. Initially conceived as an investigation of Irish literary nationalism, the project shifted its emphasis after preliminary topic modeling revealed recurring affective and ethical vocabulary rather than a clearly identifiable nationalist topic.
+
+The corpus consists of 376 records with distinct URLs collected from the Eighteenth-Century Poetry Archive (ECPA), with an intended chronological scope of 1700–1800. Using Python in Google Colab, the project combines Latent Dirichlet Allocation (LDA) topic modeling, word-frequency analysis, collocation analysis using pointwise mutual information (PMI), and exploratory VADER sentiment analysis. Computational findings are interpreted through close readings of selected poems.
+
+The results reveal recurring emotional and embodied vocabulary, including love (466 occurrences), heart (382), and soul (252). The five-topic model identifies patterns associated with lyrical sentiment, social relationships, satire, marriage, and female beauty. Close readings suggest that personal feeling can function as a language of ethical judgment and collective responsibility. Charlotte Brooke's Reliques of Irish Poetry provides a supplementary literary comparison outside the modeled corpus.
+
+The project also acknowledges limitations, including uneven author representation, missing chronological metadata, and the difficulties of applying computational tools to historical poetic language. These findings demonstrate the value of combining distant and close reading while recognizing that further comparative evidence is necessary to establish whether the observed patterns are distinctively Irish.
+
+## Data Availability
+
+The original poetic texts and metadata are available through the Eighteenth-Century Poetry Archive (https://www.eighteenthcenturypoetry.org/). The working dataset consists of 376 records. Composition and publication dates remain subject to verification. Redistribution of the dataset is subject to the archive's applicable terms.
+
+## Reproducing the Analysis
+
+1. Download or clone this GitHub repository.
+2. Open the included Jupyter notebook in Google Colab.
+3. Upload the repaired ECPA corpus CSV file to the Colab environment.
+4. Install and import the required Python libraries as specified in the notebook.
+5. Verify that the dataset filename and file path correspond to those specified in the code.
+6. Run the notebook cells in sequential order to reproduce the analysis and visualizations.
